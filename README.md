@@ -24,5 +24,17 @@ make baslat                       # http://localhost:8080 · Swagger: http://loc
 
 Docker olmadan: `./scripts/gelistirme.sh` komutları yazdırır.
 
+## Sık karşılaşılan sorunlar
+| Belirti | Çözüm |
+| --- | --- |
+| Arayüz "Backend bekleniyor…" diyor | Backend açılırken yol ağını yükler, birkaç saniye bekleyin. Sürerse `make durum` / `make log` |
+| `ECONNREFUSED ::1:8000` (yerel kurulum) | Güncel frontend 127.0.0.1 kullanır; backend'i `--host 127.0.0.1 --port 8000` ile başlatın |
+| "Veri dosyası bulunamadı" | `make veri` (Docker) ya da `python veri_indir.py` |
+| Port dolu | `.env` içinde `BACKEND_PORT` / `FRONTEND_PORT` değiştirin |
+
+## Analizler
+`make duyarlilik` hastane kapasitesi, afet şiddeti ve saat duyarlılığını; `make rotalar` ve `make dogrulama` gerçek
+seyahat süreleriyle karşılaştırmayı çalıştırır. Çıktılar `veri/analiz_sonuclari/` klasöründedir (ayrıntı: backend `analiz/README.md`).
+
 ## Belgeler
 `docs/` – UML paket, kullanım durumu, sıra, aktivite, veri akış, dağıtım ve ER diyagramları (PDF + draw.io).
