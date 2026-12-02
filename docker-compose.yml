@@ -6,6 +6,7 @@ services:
     container_name: sehir-backend
     environment:
       CORS_ORIGINS: ${CORS_ORIGINS:-http://localhost:8080}
+      TOMTOM_API_KEY: ${TOMTOM_API_KEY:-}          # canlı trafik (isteğe bağlı)
     volumes:
       - ../sehir-simulator-backend/veri:/app/veri   # indirilen veriler kalıcı
     ports:
