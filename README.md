@@ -36,5 +36,9 @@ Docker olmadan: `./scripts/gelistirme.sh` komutları yazdırır.
 `make duyarlilik` hastane kapasitesi, afet şiddeti ve saat duyarlılığını; `make rotalar` ve `make dogrulama` gerçek
 seyahat süreleriyle karşılaştırmayı çalıştırır. Çıktılar `veri/analiz_sonuclari/` klasöründedir (ayrıntı: backend `analiz/README.md`).
 
+## İnternette yayın (Hugging Face Spaces)
+`huggingface/` klasörü tek kapsayıcılık bir Docker Space'tir: kodu GitHub'dan çeker, arayüz ve API aynı adreste çalışır.
+Space'e `Dockerfile` ve `README.md` ile backend'in `veri/` klasörü yüklenir.
+
 ## Belgeler
 `docs/` – UML paket, kullanım durumu, sıra, aktivite, veri akış, dağıtım ve ER diyagramları (PDF + draw.io).
