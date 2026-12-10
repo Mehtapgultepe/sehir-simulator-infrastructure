@@ -10,6 +10,7 @@ services:
       ILCE_PROFILI: ${ILCE_PROFILI:-}              # boş = Kadıköy; basaksehir = Başakşehir (ilceler/)
       YONETICI_ANAHTARI: ${YONETICI_ANAHTARI:-}    # vatandaş bildirimlerini onaylamak için (önerilir)
       ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}    # yönetici özeti yapay zekâyla (isteğe bağlı)
+      KVKK_ILETISIM: ${KVKK_ILETISIM:-}            # aydınlatma metnindeki iletişim e-postası
     volumes:
       - ../sehir-simulator-backend/veri:/app/veri   # indirilen veriler kalıcı
     ports:
