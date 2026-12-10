@@ -19,4 +19,6 @@ Kod: [backend](https://github.com/Mehtapgultepe/sehir-simulator-backend) ·
 [altyapı](https://github.com/Mehtapgultepe/sehir-simulator-infrastructure)
 
 Veri: OpenStreetMap (ODbL), Kadıköy Belediyesi Açık Veri (CC BY 4.0), İBB Açık Veri.
-Canlı trafik için Space ayarlarına `TOMTOM_API_KEY` gizli değişkeni eklenebilir (isteğe bağlı).
+Space ayarlarına gizli değişken olarak eklenebilir: `TOMTOM_API_KEY` (canlı trafik), `YONETICI_ANAHTARI`
+(bildirim onayı), `ANTHROPIC_API_KEY` (yönetici özeti), `ILCE_PROFILI` (ör. `basaksehir`; `veri/basaksehir/` yüklenmeli).
+Vatandaş sayfası: `/vatandas/`. Space yeniden başlarsa vatandaş bildirimleri silinir (kalıcı disk yok).

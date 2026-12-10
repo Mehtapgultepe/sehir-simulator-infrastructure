@@ -17,12 +17,17 @@ Tarayıcı ──► frontend (nginx :8080) ──/api──► backend (FastAPI
 git clone https://github.com/<kullanici>/sehir-simulator-infrastructure.git
 cd sehir-simulator-infrastructure
 ./scripts/klonla.sh <kullanici>   # backend ve frontend'i yan yana klonlar
-make veri                         # bir kez: OSM verisi
+make veri                         # bir kez: OSM verisi (yol, bina, yaya ağı)
 make kritik                       # isteğe bağlı
 make baslat                       # http://localhost:8080 · Swagger: http://localhost:8000/docs
 ```
 
 Docker olmadan: `./scripts/gelistirme.sh` komutları yazdırır.
+
+- Planlama arayüzü: `http://localhost:8080` · Vatandaş sayfası (telefon, QR): `http://localhost:8080/vatandas/`
+- Başka ilçe: `make veri ILCE_PROFILI=basaksehir` ve `make baslat ILCE_PROFILI=basaksehir`
+- Resmî toplanma alanları: `make toplanma DOSYA=veri/liste.csv` · İBB deprem senaryosu: `veri/deprem_senaryosu.csv`
+- `.env`: `YONETICI_ANAHTARI` (bildirim onayı), `ANTHROPIC_API_KEY` (isteğe bağlı yönetici özeti)
 
 ## Sık karşılaşılan sorunlar
 | Belirti | Çözüm |

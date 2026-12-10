@@ -7,6 +7,9 @@ services:
     environment:
       CORS_ORIGINS: ${CORS_ORIGINS:-http://localhost:8080}
       TOMTOM_API_KEY: ${TOMTOM_API_KEY:-}          # canlı trafik (isteğe bağlı)
+      ILCE_PROFILI: ${ILCE_PROFILI:-}              # boş = Kadıköy; basaksehir = Başakşehir (ilceler/)
+      YONETICI_ANAHTARI: ${YONETICI_ANAHTARI:-}    # vatandaş bildirimlerini onaylamak için (önerilir)
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}    # yönetici özeti yapay zekâyla (isteğe bağlı)
     volumes:
       - ../sehir-simulator-backend/veri:/app/veri   # indirilen veriler kalıcı
     ports:
