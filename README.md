@@ -27,7 +27,7 @@ Docker olmadan: `./scripts/gelistirme.sh` komutları yazdırır.
 - Planlama arayüzü: `http://localhost:8080` · Vatandaş sayfası (telefon, QR): `http://localhost:8080/vatandas/`
 - Başka ilçe: `make veri ILCE_PROFILI=basaksehir` ve `make baslat ILCE_PROFILI=basaksehir`
 - Resmî toplanma alanları: `make toplanma DOSYA=veri/liste.csv` · İBB deprem senaryosu: `veri/deprem_senaryosu.csv`
-- `.env`: `YONETICI_ANAHTARI` (bildirim onayı), `ANTHROPIC_API_KEY` (isteğe bağlı yönetici özeti)
+- `.env`: `YONETICI_ANAHTARI` (bildirim onayı, saha yönetimi, tatbikat), `ANTHROPIC_API_KEY` (isteğe bağlı yönetici özeti)
 
 ## Sık karşılaşılan sorunlar
 | Belirti | Çözüm |
