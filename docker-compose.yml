@@ -9,6 +9,7 @@ services:
       TOMTOM_API_KEY: ${TOMTOM_API_KEY:-}          # canlı trafik (isteğe bağlı)
       ILCE_PROFILI: ${ILCE_PROFILI:-}              # boş = Kadıköy; basaksehir = Başakşehir (ilceler/)
       YONETICI_ANAHTARI: ${YONETICI_ANAHTARI:-}    # vatandaş bildirimlerini onaylamak için (önerilir)
+      GOREVLI_ANAHTARI: ${GOREVLI_ANAHTARI:-}      # saha görevlisi sayfası: ihtiyaç ve arama-kurtarma
       ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}    # yönetici özeti yapay zekâyla (isteğe bağlı)
       KVKK_ILETISIM: ${KVKK_ILETISIM:-}            # aydınlatma metnindeki iletişim e-postası
       VAPID_ILETISIM: ${VAPID_ILETISIM:-}          # anlık uyarı: push servislerine iletişim (mailto: / https:)
